@@ -4,8 +4,9 @@ Use the documentation link for the version you installed. Each release page incl
 
 ## Unreleased
 
-### Plugins and Cycling ZWO export
+### Plugins, Cycling ZWO export and Smart trainer control
 
+- Added the optional **Smart trainer control** personal plugin (`personal-plugins/trainer-control`, disabled by default, instant live activation from **Plugins**) to drive Bluetooth FTMS (`0x1826`) smart trainers such as the Wahoo KICKR CORE directly from Chromium browsers (Chrome, Edge, Brave, Opera) on macOS, Windows, Linux, ChromeOS, and Android. Launch saved cycling workouts from Calendar or Training plans via **Ride on trainer** or ride directly in **Quick ERG / Slope** mode on `/trainer` with live 3-second power, cadence, passive trainer HR, slope-by-default watt-range blocks with 1-tap ERG midpoint toggle, `±5%` bias, slope bailout, load release on pause, and automatic pause/reconnect on BLE drops. Control-only: Athlete Panel never records FIT files or auto-logs completion so Garmin (ANT+) or watch recordings stay duplicate-free. [Smart trainer control](features/trainer-control.md)
 - Turn **Cycling ZWO export** on or off immediately from **Plugins** on the standard release image without rebuilding or restarting (disabled by default for new installations; installations upgrading from a custom ZWO-enabled build keep it enabled, and outstanding `v0.9.0` requests can be applied immediately or withdrawn). Turning it on or off updates the Calendar and Training plans inspectors, workout editor Zwift diagnostics, and Agent Bridge Zwift proposal checks together; disabling it while a Zwift-marked proposal is pending blocks review cleanly with an **Open Plugins** link. When active, the Cycling ZWO export row in **Plugins** explains where to find **Preview ride** and **Download ZWO** and links directly to a saved cycling workout (or to Calendar and Training plans). [Cycling workout export](features/cycling-zwo-export.md) · [Plugins](features/plugins.md)
 - Pending deployment-based plugin changes on **Plugins** now explain plainly on the row what happens next (`Request saved. Waiting for the server operator to deploy it.`) while keeping **Withdraw request**.
 
@@ -15,7 +16,7 @@ Use the documentation link for the version you installed. Each release page incl
 
 ### Upgrade steps
 
-- Upgrade through the normal coordinated upgrade procedure (or local update procedure) to record Host API `1.9.0`, Training `2.22.0`, Agent Bridge `2.14.0` and live-activated Cycling ZWO export `0.2.0`; no new SQL migration is added. Installations that ran a custom ZWO-enabled `v0.9.0` build can return to the standard release image (with `--accept-custom-changes` when switching from a local/source build back to the registry image) and keep Cycling ZWO export enabled automatically.
+- Upgrade through the normal coordinated upgrade procedure (or local update procedure) to record Host API `1.9.0`, Training `2.22.0`, Agent Bridge `2.14.0`, live-activated Cycling ZWO export `0.2.0` and optional live-activated Smart trainer control `0.1.0` (disabled by default); no new SQL migration is added. Installations that ran a custom ZWO-enabled `v0.9.0` build can return to the standard release image (with `--accept-custom-changes` when switching from a local/source build back to the registry image) and keep Cycling ZWO export enabled automatically.
 
 ## v0.9.0 (2026-12-07)
 
